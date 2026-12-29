@@ -1,0 +1,11 @@
+{
+  "name": "@neolattic/widget",
+  "version": "1.0.0",
+  "description": "Embeddable Shadow DOM Chat Widget for Neolattic AI",
+  "main": "src/widget.js",
+  "scripts": {
+    "build": "echo 'Widget ready'"
+  },
+  "author": "Neolattic AI Team",
+  "license": "MIT"
+}
